@@ -12,9 +12,9 @@
 
   <!-- TOP BAR -->
   <div class="topbar">
-    <span>📍 82 Long Street, Matatiele 4730 | 245 Hlahane, Katlehong 1431</span>
-    <span>📞 +27 73 720 3944 | WhatsApp:+27 73 903 5729 info@theneservies.com</span>
-  </div>
+    <span>📍 82 Long Street, Matatiele 4730 | Thene Services proudly serves the Soweto community from our Protea Glen branch, 
+    conveniently located at <strong>6742 Tsukudu Street, Ext 11, Protea Glen, Soweto, Gauteng</strong>.
+  </p>
 
   <!-- HEADER -->
   <header>
