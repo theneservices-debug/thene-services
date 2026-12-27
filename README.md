@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  THENE TSC | Protection & Cleaners Services</>
-  <THENE TSC Protection and Cleaners Services - 100% Black Owned, EME Level 1, CIPC, PSIRA, TSC, CSD. Matatiele & Katlehong.">
+  THENE TS | Protection & Cleaners Services</>
+  <THENE TS Protection and Cleaners Services - 100% Black Owned, EME Level 1, CIPC, PSIRA, TSC, CSD. Matatiele & Katlehong.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,19 +18,19 @@
 
   <!-- HEADER -->
   <header>
-    <div class="logo">🛡️ THENE <span>TSC</span></div>
+    <div class="logo">🛡️ THENE <span>TS</span></div>
     <nav>
       <a href="#home">Home</a>
       <a href="#services">Services</a>
       <a href="#team">Team</a>
-      <a href="#contact">Contact</a>
-      <a href="https://wa.me/27739035729" class="btn-gold">Get a Quote</a>
+      <a href="#contact">Contact</a>2773 903 5729</a>
+      <a href="https://wa.me/2773 720 3944" class="btn-gold">Get a Quote</a>
     </nav>
   </header>
 
   <!-- HERO / HOME DISPLAY -->
   <section id="home" class="hero">
-    <h1>THENE TSC</h1>
+    <h1>THENE TS</h1>
     <h2>Protection & Cleaners Services</h2>
     <p class="badge">100% Black Owned • EME Level 1 • CIPC • PSIRA • TSC • CSD</p>
     <p class="sub">Security you can trust. Cleaning you can see.</p>
@@ -74,7 +74,7 @@
       <div class="card">
         <img src="images/manager.jpg" alt="Manager">
         <h3>Manager - Ntate Thene</h3>
-        <p>Navy / Gold THENE TSC Uniform</p>
+        <p>Navy / Gold THENE TS Uniform</p>
       </div>
       <div class="card">
         <img src="images/receptionist.jpg" alt="Receptionist">
@@ -91,14 +91,14 @@
     <p><b>Address 2:</b> 245 Hlahane, Katlehong 1431</p>
     <p><b>Website:</b> www.theneservices.com</p>
     <p><b>Email:</b> info@theneservies.com</p>
-    <p><b>Cell:</b> +27 73 720 3944 | WhatsApp:</b> +27 73 903 5729</p>
+    <p><b>Cell:</b> +27 73 903 5729 | WhatsApp:</b> +27 73 720 3944</p>
     <a href="mailto:info@theneservies.com" class="btn-gold">Email Us Now</a>
   </section>
 
   <!-- FOOTER -->
   <footer>
-    <p>© THENE TSC Protection & Cleaners Services | theneservices.com</p>
-    <p>info@theneservies.com | +27 73 720 3944</p>
+    <p>© THENE TS Protection & Cleaners Services | theneservices.com</p>
+    <p>info@theneservies.com | +27 73 903 5729/p>
   </footer>
 
 </body>
