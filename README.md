@@ -1,4 +1,4 @@
-Thene Protection and Cleaners Services (PTY) LTD
+#🇿🇦Thene Protection and Cleaners Services (PTY) LTD
 
 ![Thene Services](profile.jpg)
 
