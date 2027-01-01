@@ -38,7 +38,7 @@ Tap  Chat on WhatsApp - Free Quote on the website.
    Where To Get Help
 
 - 📍 82 Long Street, Matatiele 4730
-- 📍 6742 Tsukudu Street, Ext 11, Protea Glen, Soweto
+- 📍 6742 Tsukudu Street, Ext 11, Protea Glen,     Soweto
 - 📧 info@theneservices.co.za
 - 🌐 https://theneservices.netlify.app
 
