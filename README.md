@@ -2,7 +2,7 @@
 
 ![Thene Services](profile.jpg)
 
-**Trusted Protection. Spotless Spaces. Professional Service.
+  Trusted Protection. Spotless Spaces. Professional Service.
 
 Official website: https://theneservices.netlify.app
 
@@ -54,5 +54,5 @@ Next hiring:  March 2027
 
 🇿🇦 **PROUDLY SOUTH AFRICAN  🇿🇦
 
-© 2026 Thene Services. All Rights Reserved.
+© 2017 Thene Services. All Rights Reserved.
 🇿🇦 PROUDLY 100% BLACK OWNED 🇿🇦
