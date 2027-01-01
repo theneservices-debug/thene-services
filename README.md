@@ -81,7 +81,7 @@ footer a{color:#D4AF37;text-decoration:none}
 <footer id="contact">
 <h2>THENE PROTECTION AND CLEANERS SERVICES (PTY) LTD</h2>
 <p>📍 82 Long Street, Matatiele 4730<br>
-📞 +27 73 903 5729 | +27 78 622 5196<br>
+📞 +27 73 903 5729<br>
 📧 <a href="mailto:info@theneservices.com">info@theneservices.co.za</a><br>
 🌐 <a href="https://www.theneservices.com">www.theneservices.co.za</a><br>
 🏢 ANDM: ERF 1400 Ntsizwa Street, Mount Ayliff<br>
